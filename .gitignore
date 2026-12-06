@@ -1,6 +1,7 @@
 make_assets.py
+make_collage.py
+capture_final.py
+test_flow.py
 *.pyc
 __pycache__/
-_t_*.png
-test_flow.py
 _*.png
